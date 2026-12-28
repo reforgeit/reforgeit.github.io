@@ -11,13 +11,13 @@ There had been earlier attempts to standardize things, but they didn't stick. De
 
 ## How the project started
 
-My team identified the problem. We assessed EKS against ECS and chose EKS for the GitOps model and flexibility -- you can run Kubernetes on different cloud providers or even in a data center. We designed the architecture and built an MVP. That proof of concept quickly became the onboarding platform for new products and services the company was launching.
+My team identified the problem. We assessed EKS against ECS and chose EKS for the GitOps model and flexibility — you can run Kubernetes on different cloud providers or even in a data center. We designed the architecture and built an MVP. That proof of concept quickly became the onboarding platform for new products and services the company was launching.
 
 Separately, I also led an initiative to standardize CI/CD with GitHub Actions reusable workflows and composite actions. That work started during the [Bitbucket to GitHub migration](/work/github-migration/) and helped across the board, even for teams that never moved to the platform.
 
 ## What we built
 
-The platform was designed from scratch. EKS, ArgoCD, and Helm weren't used at the company before this. Backstage was in use but just getting wider adoption -- we provided the first self-service templates. We built everything ourselves: GitHub organization configuration via Terraform (org secrets, variables, and OIDC role access to AWS -- mapping repos to roles to accounts), reusable workflows, composite actions, Terraform modules, Helm charts.
+The platform was designed from scratch. EKS, ArgoCD, and Helm weren't used at the company before this. Backstage was in use but just getting wider adoption — we provided the first self-service templates. We built everything ourselves: GitHub organization configuration via Terraform (org secrets, variables, and OIDC role access to AWS — mapping repos to roles to accounts), reusable workflows, composite actions, Terraform modules, Helm charts.
 
 The team was 5-7 people, with me leading the project. I oversaw priorities and architecture, started discussions on what was needed versus what wasn't, assigned work to the team. I also implemented a lot of it directly: Terraform and IaC for EKS setup across multiple accounts and regions, self-service namespace management, Helm chart development and reviews, reusable workflows, and application templates (initially bash scripts, later migrated to copier).
 
@@ -26,9 +26,9 @@ The stack:
 - **ArgoCD** for GitOps deployments. Teams manage their own ArgoCD app definitions and self-manage their workloads through Argo.
 - **Terraform** for infrastructure provisioning. Company-wide modules for consistent setups across accounts and regions.
 - **GitHub Actions** with reusable workflows and composite actions, plugged into application templates.
-- **Backstage** for application scaffolding. Create a repo from a template, pre-wired with ArgoCD, GitHub Actions, NewRelic, and Helm -- ready to deploy.
+- **Backstage** for application scaffolding. Create a repo from a template, pre-wired with ArgoCD, GitHub Actions, NewRelic, and Helm — ready to deploy.
 - **NewRelic** for observability. Standardized dashboards and alerting come with every deployment.
-- **Copier** for template management. Repos created from our templates run a daily workflow that checks for upstream template changes and opens a PR via `copier update` if anything changed. No auto-merge -- devs review every update. Template fixes propagate to all downstream repos automatically. Supports both polyrepo and monorepo setups.
+- **Copier** for template management. Repos created from our templates run a daily workflow that checks for upstream template changes and opens a PR via `copier update` if anything changed. No auto-merge — devs review every update. Template fixes propagate to all downstream repos automatically. Supports both polyrepo and monorepo setups.
 - **Release Please** embedded into essentially everything releasable: reusable workflows, composite actions, Helm charts, Terraform modules, copier templates, and repos created from templates. Conventional commits plus semantic versioning for all of it.
 
 ## How teams use it
@@ -51,4 +51,7 @@ AWS EKS, ArgoCD, Terraform, GitHub Actions, Backstage, NewRelic, Helm, Karpenter
 
 ---
 
-<a href="/work/" class="btn btn-secondary">&larr; Back to Selected Work</a>
+<div class="section-actions">
+  <a href="/work/" class="btn btn-secondary">&larr; Back to Selected Work</a>
+  <a href="/contact/" class="btn">Get in Touch</a>
+</div>

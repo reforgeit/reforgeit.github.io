@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Services"
-description: "DevOps consulting services: infrastructure audit, implementation (Kubernetes, CI/CD, Terraform), and ongoing advisory retainer. Remote, available globally."
+description: "DevOps consulting services from Milosz Czajkowski (ReforgeIT): infrastructure audit, implementation (Kubernetes, CI/CD, Terraform), and ongoing advisory retainer. Remote globally."
 permalink: /services/
 ---
 
@@ -11,13 +11,13 @@ I fix infrastructure that's slowing your team down and build the systems that le
 
 ## Infrastructure Audit
 
-I review your cloud and DevOps setup. I find the problems and the waste, then give you a concrete plan to fix it.
+I review your cloud and DevOps setup, identify bottlenecks and waste, and deliver a concrete plan to fix them.
 
 **What you get:**
 - Architecture diagram of your current state
 - Written findings with severity ratings
 - Prioritized recommendations roadmap
-- Walkthrough session with your team
+- Walkthrough session with your engineering team
 
 **Timeline:** 1–2 weeks
 
@@ -27,14 +27,14 @@ I review your cloud and DevOps setup. I find the problems and the waste, then gi
 
 ## Implementation
 
-I build infrastructure, pipelines, and platforms. I've done this at scale: a company-wide platform serving 30+ teams, a migration of hundreds of repos, production Kubernetes clusters handling real traffic.
+I build production infrastructure, pipelines, and platforms. I've done this at scale: a company-wide platform serving 30+ teams, a migration of hundreds of repos, and production Kubernetes clusters handling real traffic.
 
 **Example projects:**
-- Kubernetes cluster setup and optimization
-- CI/CD pipeline design (GitHub Actions, ArgoCD)
-- Infrastructure as Code rollout (Terraform)
+- Kubernetes (EKS) cluster setup, upgrades, and Karpenter optimization
+- CI/CD pipeline design and migration (GitHub Actions, ArgoCD)
+- Infrastructure as Code rollout (Terraform, modular multi-account AWS)
 - Monitoring and observability (NewRelic, ELK)
-- Internal Developer Platform development
+- Internal Developer Platform development (Backstage, Helm, Copier)
 
 **Timeline:** 1–3 months, depending on scope
 
@@ -42,18 +42,25 @@ I build infrastructure, pipelines, and platforms. I've done this at scale: a com
 
 <div class="service-card" markdown="1">
 
-## Advisory & Retainer
+## Advisory &amp; Retainer
 
-Ongoing access to a senior DevOps engineer who knows your stack. I review architecture decisions, debug production issues alongside your team, and help your engineers handle it themselves next time.
+Ongoing access to a senior DevOps engineer who knows your stack. I review architecture decisions, debug production issues alongside your team, and help your engineers own it long-term.
 
 **What's included:**
 - Architecture reviews and technical guidance
-- On-call support when deployments break
-- Pair sessions with your engineers
-- Shared modules, templates, and documentation
+- Support when deployments or clusters misbehave
+- Pair sessions and mentoring with your engineers
+- Shared modules, templates, and clear documentation
 
 **Timeline:** Monthly engagement
 
 </div>
 
-Not sure which fits? [Let's figure it out together](/contact/).
+<div class="callout callout--primary" markdown="1">
+**Engagement details:** Available for remote B2B engagements worldwide (CET/CEST timezone), contracted through **{{ site.company.legal_name }}**. Not sure which option fits your team? Let's talk through your current setup first.
+</div>
+
+<div class="section-actions">
+  <a href="/contact/" class="btn">Start a Conversation</a>
+  <a href="/work/" class="btn btn-secondary">See Past Work</a>
+</div>

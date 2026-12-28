@@ -1,5 +1,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js-enabled');</script>
+{% if site.google_site_verification and site.google_site_verification != "" %}
+<meta name="google-site-verification" content="{{ site.google_site_verification }}">
+{% endif %}
 
 <!-- Theme color for browser UI -->
 <meta name="theme-color" content="#0d1117">
@@ -26,23 +30,62 @@
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 {% feed_meta %}
 
-<!-- Structured data: Person -->
+<!-- Structured data: Person & Organization -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "{{ site.author.name }}",
-  "jobTitle": "{{ site.tagline }}",
-  "url": "{{ site.url }}",
-  "sameAs": [
-    "https://linkedin.com/in/{{ site.author.linkedin }}",
-    "https://github.com/{{ site.author.github }}"
-  ],
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Poznan",
-    "addressCountry": "PL"
-  },
-  "knowsAbout": ["AWS", "Kubernetes", "Terraform", "DevOps", "Platform Engineering", "GitHub Actions", "ArgoCD"]
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "{{ site.url }}/#person",
+      "name": "{{ site.author.name }}",
+      "jobTitle": "{{ site.tagline }}",
+      "url": "{{ site.url }}",
+      "email": "mailto:{{ site.author.email }}",
+      "worksFor": { "@id": "{{ site.url }}/#organization" },
+      "sameAs": [
+        "https://linkedin.com/in/{{ site.author.linkedin }}",
+        "https://github.com/{{ site.author.github }}"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Poznań",
+        "addressCountry": "PL"
+      },
+      "knowsAbout": ["AWS", "Kubernetes", "Terraform", "DevOps", "Platform Engineering", "GitHub Actions", "ArgoCD", "Backstage"]
+    },
+    {
+      "@type": "Organization",
+      "@id": "{{ site.url }}/#organization",
+      "name": "{{ site.company.brand }}",
+      "legalName": "{{ site.company.legal_name }}",
+      "duns": "{{ site.company.duns }}",
+      "url": "{{ site.url }}",
+      "email": "mailto:{{ site.company.email }}",
+      "founder": { "@id": "{{ site.url }}/#person" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Poznań",
+        "addressCountry": "PL"
+      },
+      "sameAs": [
+        "https://github.com/{{ site.author.github }}",
+        "https://linkedin.com/in/{{ site.author.linkedin }}"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "email": "{{ site.company.email }}"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "{{ site.company.support_email }}",
+          "url": "{{ site.url }}/apps/"
+        }
+      ]
+    }
+  ]
 }
 </script>

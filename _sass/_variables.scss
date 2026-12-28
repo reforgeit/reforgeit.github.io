@@ -22,6 +22,7 @@
 
   // Text colors
   --text-primary: #c9d1d9;
+  --text-secondary: #adbac7;
   --text-muted: #8b949e;
 
   // Borders
@@ -56,6 +57,7 @@
   --font-mono: 'Fira Code', monospace;
 
   // Type scale
+  --font-size-2xs: 0.7rem;     // 11.2px - compact mobile buttons
   --font-size-xs: 0.75rem;     // 12px - captions, fine print
   --font-size-sm: 0.875rem;    // 14px - small text, meta
   --font-size-base: 1rem;      // 16px - body text

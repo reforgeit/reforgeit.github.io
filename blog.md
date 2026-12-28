@@ -1,10 +1,11 @@
 ---
 layout: page
 title: "Blog"
+description: "Technical notes on DevOps, AWS, Kubernetes, and platform engineering by Milosz Czajkowski."
 permalink: /blog/
 ---
 
-Thoughts on DevOps, cloud infrastructure, and platform engineering.
+Notes on DevOps, cloud infrastructure, and platform engineering.
 
 {% if site.posts.size > 0 %}
 <ul class="post-list">
@@ -19,5 +20,7 @@ Thoughts on DevOps, cloud infrastructure, and platform engineering.
   {% endfor %}
 </ul>
 {% else %}
-Coming soon.
+<div class="callout" markdown="1">
+**Posts are in the works.** In the meantime, check out detailed write-ups of past engineering work in [Selected Work](/work/).
+</div>
 {% endif %}

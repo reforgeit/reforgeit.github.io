@@ -1,11 +1,11 @@
 ---
 layout: page
 title: "About"
-description: "Milosz Czajkowski — DevOps Technical Lead with 8+ years building cloud infrastructure across defence, finance, and automotive. Based in Poznan, Poland."
+description: "Milosz Czajkowski — DevOps Technical Lead with 9+ years building cloud infrastructure across defense, finance, and automotive. Based in Poznań, Poland."
 permalink: /about/
 ---
 
-I'm Milosz Czajkowski, a DevOps Technical Lead working remotely from Poznan, Poland. I design internal developer platforms and fix the infrastructure nobody wants to touch.
+I'm Milosz Czajkowski, a DevOps Technical Lead working remotely from Poznań, Poland. I design internal developer platforms and fix the infrastructure nobody wants to touch.
 
 ## Background
 
@@ -31,23 +31,23 @@ I started in defense tech at BAE Systems, maintaining CI/CD for enterprise syste
   <div class="timeline-item">
     <span class="timeline-date">2019 — 2021</span>
     <h3 class="timeline-title">DevOps Engineer</h3>
-    <span class="timeline-company">GFT · Poznan, Poland</span>
+    <span class="timeline-company">GFT · Poznań, Poland</span>
     <p>CI/CD pipelines for financial services. Infrastructure as Code for AWS and Kubernetes. Deployed and maintained the ELK stack for centralized production logging.</p>
   </div>
   <div class="timeline-item">
     <span class="timeline-date">2017 — 2019</span>
     <h3 class="timeline-title">Technical Consultant</h3>
-    <span class="timeline-company">BAE Systems Applied Intelligence · Poznan, Poland</span>
+    <span class="timeline-company">BAE Systems Applied Intelligence · Poznań, Poland</span>
     <p>Company-wide CI/CD with Jenkins. Technical support for clients during release cycles and production deployments. Server and database administration.</p>
   </div>
 </div>
 
 ## How I Work
 
-- **With your team** -- I work alongside your engineers, not in a silo
-- **Documentation-first** -- if it's not written down, it didn't happen
-- **Less is more** -- I'd rather delete code than add abstractions
-- **Async-native** -- remote work across timezones is my default mode
+- **With your team** — I work alongside your engineers, not in a silo
+- **Documentation-first** — if it's not written down, it didn't happen
+- **Less is more** — I'd rather delete code than add abstractions
+- **Async-native** — remote work across timezones is my default mode
 
 ## Selected Work {#selected-work}
 
@@ -58,6 +58,7 @@ I started in defense tech at BAE Systems, maintaining CI/CD for enterprise syste
       <p>Designed and built a platform on AWS EKS with ArgoCD, Terraform, and Backstage. Adopted company-wide. 30+ teams now deploy autonomously.</p>
     </div>
     <div class="card-meta">Keyloop · AWS EKS, ArgoCD, Terraform, Backstage</div>
+    <span class="card-cta">Read case study &rarr;</span>
   </a>
   <a href="/work/github-migration/" class="card card--accent card--interactive">
     <h3 class="card-title">GitHub Migration</h3>
@@ -65,6 +66,7 @@ I started in defense tech at BAE Systems, maintaining CI/CD for enterprise syste
       <p>Migrated hundreds of repos and pipelines from Bitbucket/Bamboo to GitHub. Built shared Actions templates and a self-service tool so teams could move at their own pace.</p>
     </div>
     <div class="card-meta">Keyloop · GitHub Actions, Bitbucket, Bamboo</div>
+    <span class="card-cta">Read case study &rarr;</span>
   </a>
   <div class="card card--accent">
     <h3 class="card-title">EKS Operations at Scale</h3>
@@ -74,7 +76,7 @@ I started in defense tech at BAE Systems, maintaining CI/CD for enterprise syste
     <div class="card-meta">Keyloop · Kubernetes, Karpenter, AWS ALB</div>
   </div>
   <div class="card card--accent">
-    <h3 class="card-title">IaC & Observability Stack</h3>
+    <h3 class="card-title">IaC &amp; Observability Stack</h3>
     <div class="card-content">
       <p>Built Terraform and Helm-based infrastructure for AWS and Kubernetes. Set up centralized ELK logging that made debugging production issues straightforward.</p>
     </div>
@@ -87,23 +89,51 @@ I started in defense tech at BAE Systems, maintaining CI/CD for enterprise syste
 **Certification:** AWS Certified Solutions Architect, Associate
 
 **Education:**
-- MSc Mathematics, Adam Mickiewicz University, Poznan
-- BSc Mathematics, Adam Mickiewicz University, Poznan
+- MSc Mathematics, Adam Mickiewicz University, Poznań
+- BSc Mathematics, Adam Mickiewicz University, Poznań
+
+**Consulting Entity:** Independent B2B practice operated under **{{ site.company.legal_name }}** ([Company &amp; Legal Info](/legal/)).
 
 ## Technical Skills
 
-<ul class="skill-tags">
-  <li><span class="skill-tag">AWS</span></li>
-  <li><span class="skill-tag">Kubernetes</span></li>
-  <li><span class="skill-tag">Terraform</span></li>
-  <li><span class="skill-tag">GitHub Actions</span></li>
-  <li><span class="skill-tag">ArgoCD</span></li>
-  <li><span class="skill-tag">Helm</span></li>
-  <li><span class="skill-tag">Docker</span></li>
-  <li><span class="skill-tag">Python</span></li>
-  <li><span class="skill-tag">Bash</span></li>
-  <li><span class="skill-tag">Linux</span></li>
-  <li><span class="skill-tag">NewRelic</span></li>
-  <li><span class="skill-tag">Backstage</span></li>
-</ul>
+<div class="skill-groups">
+  <div class="skill-group">
+    <h3>Cloud &amp; IaC</h3>
+    <ul class="skill-tags">
+      <li><span class="skill-tag">AWS</span></li>
+      <li><span class="skill-tag">Terraform</span></li>
+      <li><span class="skill-tag">CloudFormation</span></li>
+      <li><span class="skill-tag">Linux</span></li>
+    </ul>
+  </div>
+  <div class="skill-group">
+    <h3>Containers &amp; Kubernetes</h3>
+    <ul class="skill-tags">
+      <li><span class="skill-tag">Kubernetes (EKS)</span></li>
+      <li><span class="skill-tag">Docker</span></li>
+      <li><span class="skill-tag">Helm</span></li>
+      <li><span class="skill-tag">Karpenter</span></li>
+      <li><span class="skill-tag">AWS ALB</span></li>
+    </ul>
+  </div>
+  <div class="skill-group">
+    <h3>CI/CD &amp; Platform</h3>
+    <ul class="skill-tags">
+      <li><span class="skill-tag">GitHub Actions</span></li>
+      <li><span class="skill-tag">ArgoCD</span></li>
+      <li><span class="skill-tag">Backstage</span></li>
+      <li><span class="skill-tag">Copier</span></li>
+      <li><span class="skill-tag">Release Please</span></li>
+    </ul>
+  </div>
+  <div class="skill-group">
+    <h3>Observability &amp; Automation</h3>
+    <ul class="skill-tags">
+      <li><span class="skill-tag">NewRelic</span></li>
+      <li><span class="skill-tag">ELK Stack</span></li>
+      <li><span class="skill-tag">Python</span></li>
+      <li><span class="skill-tag">Bash</span></li>
+    </ul>
+  </div>
+</div>
 

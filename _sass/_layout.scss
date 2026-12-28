@@ -2,6 +2,12 @@
 // LAYOUT - Generous Spacing System
 // =============================================================================
 
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
 .wrapper {
   max-width: var(--content-max-width);
   margin: 0 auto;
@@ -19,7 +25,7 @@
 .page-content {
   // Generous vertical padding for luxury feel
   padding: var(--section-padding-mobile) 0;
-  min-height: calc(100vh - 200px);
+  flex: 1 0 auto;
 
   @media (min-width: 768px) {
     padding: var(--section-padding) 0;

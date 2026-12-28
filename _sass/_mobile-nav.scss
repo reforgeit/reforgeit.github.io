@@ -11,15 +11,21 @@ a, button, input, select, textarea, [role="button"] {
   touch-action: manipulation;
 }
 
-// Ensure minimum touch target size (48x48px)
+// Ensure minimum touch target size (48x48px) on touch/mobile viewports
 .btn,
 a.btn,
-.nav-link,
-.page-link,
 .hamburger,
 .mobile-nav-link {
   min-height: 48px;
   min-width: 48px;
+}
+
+@media (max-width: 767px) {
+  .nav-link,
+  .page-link {
+    min-height: 48px;
+    min-width: 48px;
+  }
 }
 
 // Touch feedback - tap highlight color
@@ -211,6 +217,14 @@ a, button, .card, .btn {
     color: var(--color-primary);
     background: var(--bg-elevated);
     text-decoration: none;
+  }
+
+  &--active,
+  &[aria-current="page"] {
+    color: var(--color-primary);
+    background: rgba(57, 255, 20, 0.08);
+    border-left: 3px solid var(--color-primary);
+    padding-left: 13px;
   }
 }
 

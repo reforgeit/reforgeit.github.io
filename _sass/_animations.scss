@@ -38,20 +38,20 @@
   }
 }
 
-// Base state: hidden until triggered
-.animate-on-scroll {
+// Base state: hidden until triggered ONLY when JS is enabled (progressive enhancement)
+html.js-enabled .animate-on-scroll {
   opacity: 0;
   transform: translateY(24px);
   transition: none; // Prevent flash on load
 }
 
 // Animated state: triggered by Intersection Observer
-.animate-in {
+html.js-enabled .animate-in {
   animation: fadeUp 0.6s var(--ease-out) forwards;
 }
 
 // Animation variants
-.animate-on-scroll.fade-only {
+html.js-enabled .animate-on-scroll.fade-only {
   transform: none;
 
   &.animate-in {
@@ -59,7 +59,7 @@
   }
 }
 
-.animate-on-scroll.scale-in {
+html.js-enabled .animate-on-scroll.scale-in {
   transform: scale(0.95);
 
   &.animate-in {
@@ -191,30 +191,45 @@ a:not(.btn):not(.nav-link):not(.page-link):not(.site-title):not(.card) {
 
 // ---------------------------------------------------------------------------
 // REDUCED MOTION SUPPORT
-// Respect user preferences, show content without animation
+// Disable vestibular/spatial motion & loops while preserving subtle color feedback
 // ---------------------------------------------------------------------------
 
 @media (prefers-reduced-motion: reduce) {
-  // Disable all animations
-  *,
-  *::before,
-  *::after {
-    animation: none !important;
-    transition: none !important;
-    scroll-behavior: auto !important;
+  html {
+    scroll-behavior: auto;
   }
 
-  // Show scroll-triggered elements immediately
-  .animate-on-scroll {
+  // Disable looping and entrance keyframe animations
+  .hero-orb,
+  .gradient-text,
+  .scroll-indicator-arrow,
+  .typed-cursor,
+  .site-title .cursor,
+  .animate-in {
+    animation: none !important;
+  }
+
+  // Show scroll-triggered elements immediately without movement
+  html.js-enabled .animate-on-scroll {
     opacity: 1;
     transform: none;
   }
 
-  // Remove hover transforms
-  .btn:hover,
-  .btn:active,
-  .card:hover {
-    transform: none;
+  // Remove spatial hover/active transforms while retaining gentle color transitions
+  .btn,
+  a.btn,
+  .card,
+  .card .card-cta {
+    transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+
+    &:hover,
+    &:active {
+      transform: none;
+    }
+  }
+
+  .mobile-nav-drawer {
+    transition: none;
   }
 }
 

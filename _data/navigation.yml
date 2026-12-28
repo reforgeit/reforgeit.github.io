@@ -5,7 +5,20 @@ main:
     url: /work/
   - title: "About"
     url: /about/
-  - title: "Blog"
-    url: /blog/
   - title: "Contact"
     url: /contact/
+  # Uncomment once posts are added to _posts/:
+  # - title: "Blog"
+  #   url: /blog/
+
+footer_legal:
+  - title: "Apps & Games"
+    url: /apps/
+  - title: "Legal"
+    url: /legal/
+  - title: "Privacy"
+    url: /privacy/
+  - title: "Data Deletion"
+    url: /data-deletion/
+  - title: "Terms"
+    url: /terms/

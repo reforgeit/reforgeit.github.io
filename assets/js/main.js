@@ -70,12 +70,16 @@
   const mobileNavFocusable = mobileNav ? mobileNav.querySelectorAll('a, button') : [];
 
   if (hamburger && mobileNav) {
+    let savedScrollY = 0;
+
     // Set initial tabindex to -1 (nav starts hidden)
     mobileNavFocusable.forEach(el => el.setAttribute('tabindex', '-1'));
 
     function openNav() {
+      savedScrollY = window.scrollY;
       hamburger.setAttribute('aria-expanded', 'true');
       mobileNav.setAttribute('aria-hidden', 'false');
+      document.body.style.top = `-${savedScrollY}px`;
       document.body.classList.add('nav-open');
       // Make focusable elements tabbable
       mobileNavFocusable.forEach(el => el.removeAttribute('tabindex'));
@@ -89,6 +93,8 @@
       hamburger.setAttribute('aria-expanded', 'false');
       mobileNav.setAttribute('aria-hidden', 'true');
       document.body.classList.remove('nav-open');
+      document.body.style.top = '';
+      window.scrollTo(0, savedScrollY);
       // Remove from tab order when hidden
       mobileNavFocusable.forEach(el => el.setAttribute('tabindex', '-1'));
     }
@@ -236,18 +242,23 @@
   // Automatically add animate-on-scroll to page content sections
   // ==========================================================================
 
-  const pageContent = document.querySelector('.page-content .wrapper');
-  if (pageContent && motionAllowed()) {
-    // Add animate-on-scroll to direct children (h2, p, ul, hr, etc.)
-    const contentElements = pageContent.querySelectorAll(':scope > h2, :scope > h3, :scope > p, :scope > ul, :scope > ol, :scope > hr, :scope > .card, :scope > .btn');
+  const contentRoot = document.querySelector('.page-content .page-body') || document.querySelector('.page-content .wrapper');
+  if (contentRoot && motionAllowed()) {
+    const contentElements = contentRoot.querySelectorAll(
+      ':scope > h2, :scope > h3, :scope > p, :scope > ul, :scope > ol, :scope > hr, ' +
+      ':scope > .card, :scope > .card-grid, :scope > .card-grid--3, :scope > .stats-grid, ' +
+      ':scope > .service-card, :scope > .timeline, :scope > .contact-grid, ' +
+      ':scope > .skill-groups, :scope > .callout, :scope > .info-table, ' +
+      ':scope > .section-actions, :scope > .btn'
+    );
     let staggerIndex = 1;
 
     contentElements.forEach((el) => {
       el.classList.add('animate-on-scroll');
       el.setAttribute('data-stagger', Math.min(staggerIndex, 6));
       staggerIndex++;
-      // Reset stagger after hr (section break)
-      if (el.tagName === 'HR') {
+      // Reset stagger after hr or section headings
+      if (el.tagName === 'HR' || el.tagName === 'H2') {
         staggerIndex = 1;
       }
     });
@@ -271,8 +282,8 @@
           }
         });
       }, {
-        threshold: 0.15,
-        rootMargin: '0px 0px -50px 0px'
+        threshold: 0.05,
+        rootMargin: '0px 0px -20px 0px'
       });
 
       animateOnScroll.forEach(el => observer.observe(el));

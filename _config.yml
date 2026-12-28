@@ -4,11 +4,15 @@
 
 title: "Milosz Czajkowski"
 tagline: "DevOps Technical Lead & Consultant"
-description: "DevOps consultant specializing in AWS, Kubernetes, and platform engineering. Helping engineering teams build and scale cloud infrastructure."
-url: "https://reforgeit.github.io"
+description: "DevOps Technical Lead & Consultant at ReforgeIT. Specializing in AWS, Kubernetes, Terraform, and internal developer platforms. Based in Poznań, Poland, working remotely globally."
+url: "https://reforgeit.dev"
 baseurl: ""
 lang: "en"
 timezone: "Europe/Warsaw"
+
+# Optional: Google Search Console HTML meta tag verification code
+# (Cloudflare DNS TXT verification is recommended; leave blank if using DNS)
+google_site_verification: ""
 
 # =============================================================================
 # AUTHOR / CONTACT
@@ -16,10 +20,24 @@ timezone: "Europe/Warsaw"
 
 author:
   name: "Milosz Czajkowski"
-  email: "milosz.czajkowski.reforgeit@gmail.com"
+  email: "contact@reforgeit.dev"
   linkedin: "milosz-czajkowski"
   github: "reforgeit"
-  location: "Poznan, Poland"
+  location: "Poznań, Poland"
+
+# =============================================================================
+# COMPANY / LEGAL (Google Play Organization & B2B Consulting)
+# =============================================================================
+
+company:
+  brand: "ReforgeIT"
+  legal_name: "reforgeIT Miłosz Czajkowski"
+  duns: "674367423"
+  location: "Poznań, Poland"
+  country: "Poland"
+  email: "contact@reforgeit.dev"
+  support_email: "support@reforgeit.dev"
+  privacy_email: "privacy@reforgeit.dev"
 
 # =============================================================================
 # SEO & SOCIAL
@@ -45,6 +63,16 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
+
+# Collections (ready for future Google Play mobile apps/games pages in _apps/)
+collections:
+  apps:
+    output: true
+    permalink: /apps/:name/
+
+# Include dotfiles needed for mobile app verification (e.g., Android App Links)
+include:
+  - .well-known
 
 # =============================================================================
 # EXCLUDES
@@ -73,3 +101,8 @@ defaults:
       path: ""
     values:
       image: /assets/images/og-image.png
+  - scope:
+      path: ""
+      type: "apps"
+    values:
+      layout: app

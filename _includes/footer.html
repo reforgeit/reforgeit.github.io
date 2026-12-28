@@ -7,10 +7,18 @@
       <span aria-hidden="true">&bull;</span>
       <a href="mailto:{{ site.author.email }}" aria-label="Email">Email</a>
     </p>
+    <nav class="footer-legal" aria-label="Company and legal links">
+      {% for item in site.data.navigation.footer_legal %}
+        {% unless forloop.first %}<span class="footer-sep" aria-hidden="true">&middot;</span>{% endunless %}
+        <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+      {% endfor %}
+    </nav>
     <p class="copyright">
-      &copy; {{ site.time | date: '%Y' }} {{ site.author.name }}
+      &copy; {{ site.time | date: '%Y' }} {{ site.company.legal_name }}
       <span aria-hidden="true">&bull;</span>
-      {{ site.author.location }}
+      {{ site.company.location }}
+      <span aria-hidden="true">&bull;</span>
+      D-U-N-S: {{ site.company.duns }}
     </p>
   </div>
 </footer>

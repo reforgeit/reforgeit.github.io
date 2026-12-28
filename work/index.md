@@ -15,6 +15,7 @@ Projects I've led or been a core contributor on.
 <p>Designed and built a platform on AWS EKS with ArgoCD, Terraform, and Backstage. Adopted company-wide. 30+ teams now deploy autonomously.</p>
 </div>
 <div class="card-meta">AWS EKS, ArgoCD, Terraform, Backstage, NewRelic</div>
+<span class="card-cta">Read case study &rarr;</span>
 </a>
 
 <a href="/work/github-migration/" class="card card--accent card--interactive">
@@ -23,6 +24,7 @@ Projects I've led or been a core contributor on.
 <p>Migrated hundreds of repos and pipelines from Bitbucket/Bamboo to GitHub. Built shared Actions templates and a self-service migration tool so teams could move at their own pace.</p>
 </div>
 <div class="card-meta">GitHub Actions, Backstage, Bitbucket, Bamboo</div>
+<span class="card-cta">Read case study &rarr;</span>
 </a>
 
 <div class="card card--accent">
@@ -34,11 +36,16 @@ Projects I've led or been a core contributor on.
 </div>
 
 <div class="card card--accent">
-<h3 class="card-title">IaC & Observability Stack</h3>
+<h3 class="card-title">IaC &amp; Observability Stack</h3>
 <div class="card-content">
 <p>Built Terraform and Helm-based infrastructure for AWS and Kubernetes. Set up centralized ELK logging that made debugging production issues straightforward.</p>
 </div>
 <div class="card-meta">Terraform, Helm, ELK Stack</div>
 </div>
 
+</div>
+
+<div class="section-actions">
+  <a href="/contact/" class="btn">Discuss a Project</a>
+  <a href="/services/" class="btn btn-secondary">View Services</a>
 </div>

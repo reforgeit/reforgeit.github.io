@@ -96,7 +96,8 @@ a.btn {
   }
 }
 
-.btn-secondary {
+.btn-secondary,
+a.btn-secondary {
   border-color: var(--color-secondary);
   color: var(--color-secondary);
 
@@ -177,6 +178,26 @@ a.btn {
     font-size: var(--font-size-sm);
     margin-top: var(--space-4);
   }
+
+  // Subtle interactive cue for clickable case study cards
+  .card-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-top: var(--space-4);
+    font-family: var(--font-heading);
+    font-size: var(--font-size-xs);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wider);
+    color: var(--color-secondary);
+    transition: color var(--transition-fast), transform var(--transition-fast);
+  }
+
+  &[href]:hover .card-cta,
+  &.card--interactive:hover .card-cta {
+    color: var(--color-primary);
+    transform: translateX(4px);
+  }
 }
 
 // Card variants
@@ -204,18 +225,159 @@ a.btn {
   }
 }
 
-// Card grid layout
+// Card grid layout (2 columns inside 800px wrapper for balanced cards)
 .card-grid {
   display: grid;
   gap: var(--space-6);
 
   @media (min-width: 768px) {
     grid-template-columns: repeat(2, 1fr);
-    gap: var(--space-8);
+    gap: var(--space-6);
+  }
+}
+
+// 3-column compact grid (capabilities / highlights)
+.card-grid--3 {
+  display: grid;
+  gap: var(--space-5);
+  margin: var(--space-8) 0;
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(3, 1fr);
   }
 
-  @media (min-width: 1024px) {
-    grid-template-columns: repeat(3, 1fr);
+  .card {
+    padding: var(--space-6);
+  }
+
+  .card-title {
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--space-3);
+  }
+
+  .card-content p {
+    font-size: var(--font-size-sm);
+    color: var(--text-muted);
+    margin-bottom: 0;
+  }
+}
+
+// Impact stats bar (homepage proof metrics)
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+  margin: 0 0 var(--space-12);
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.stat-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: var(--space-5) var(--space-4);
+  text-align: center;
+  transition: border-color var(--transition-normal);
+
+  &:hover {
+    border-color: rgba(57, 255, 20, 0.35);
+  }
+}
+
+.stat-value {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: var(--font-size-2xl);
+  color: var(--color-primary);
+  line-height: var(--leading-tight);
+  margin-bottom: var(--space-2);
+}
+
+.stat-label {
+  display: block;
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+  line-height: var(--leading-snug);
+}
+
+// Terminal callout box (notes, empty states, support info)
+.callout {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--color-secondary);
+  border-radius: 6px;
+  padding: var(--space-6);
+  margin: var(--space-8) 0;
+
+  > :first-child {
+    margin-top: 0;
+  }
+
+  > :last-child {
+    margin-bottom: 0;
+  }
+
+  &--primary {
+    border-left-color: var(--color-primary);
+  }
+}
+
+// Structured key-value info table (legal details, app metadata)
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: var(--space-6) 0 var(--space-8);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+
+  tr {
+    border-bottom: 1px solid var(--border-color);
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+
+  th,
+  td {
+    padding: var(--space-4) var(--space-5);
+    text-align: left;
+    vertical-align: top;
+    font-size: var(--font-size-sm);
+  }
+
+  th {
+    font-family: var(--font-heading);
+    color: var(--color-primary);
+    font-weight: 400;
+    width: 34%;
+    background: var(--bg-elevated);
+  }
+
+  td {
+    color: var(--text-primary);
+    word-break: break-word;
+  }
+
+  @media (max-width: 600px) {
+    th,
+    td {
+      display: block;
+      width: 100%;
+    }
+
+    th {
+      padding-bottom: var(--space-1);
+    }
+
+    td {
+      padding-top: var(--space-2);
+    }
   }
 }
 

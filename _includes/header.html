@@ -14,7 +14,13 @@
     <!-- Desktop navigation -->
     <nav class="site-nav site-nav--desktop" aria-label="Main navigation">
       {% for item in site.data.navigation.main %}
-        <a class="page-link{% if page.url == item.url %} page-link--active{% endif %}" href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>
+        {% assign is_active = false %}
+        {% if page.url == item.url %}
+          {% assign is_active = true %}
+        {% elsif item.url != '/' and page.url contains item.url %}
+          {% assign is_active = true %}
+        {% endif %}
+        <a class="page-link{% if is_active %} page-link--active{% endif %}" href="{{ item.url | relative_url }}"{% if is_active %} aria-current="page"{% endif %}>
           {{ item.title }}
         </a>
       {% endfor %}
@@ -25,17 +31,23 @@
   <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
     <div class="mobile-nav-drawer">
       <div class="mobile-nav-header">
-        <button class="mobile-nav-title" aria-label="Close menu">> menu_</button>
+        <button class="mobile-nav-title" aria-label="Close menu">&gt; menu_</button>
         <button class="mobile-nav-close" aria-label="Close menu">
           <span aria-hidden="true">&times;</span>
         </button>
       </div>
       <div class="mobile-nav-content">
-        <a class="mobile-nav-link" href="{{ '/' | relative_url }}">
+        <a class="mobile-nav-link{% if page.url == '/' %} mobile-nav-link--active{% endif %}" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>
           <span class="mobile-nav-prefix">&gt;</span> Home
         </a>
         {% for item in site.data.navigation.main %}
-          <a class="mobile-nav-link" href="{{ item.url | relative_url }}">
+          {% assign is_active = false %}
+          {% if page.url == item.url %}
+            {% assign is_active = true %}
+          {% elsif item.url != '/' and page.url contains item.url %}
+            {% assign is_active = true %}
+          {% endif %}
+          <a class="mobile-nav-link{% if is_active %} mobile-nav-link--active{% endif %}" href="{{ item.url | relative_url }}"{% if is_active %} aria-current="page"{% endif %}>
             <span class="mobile-nav-prefix">&gt;</span> {{ item.title }}
           </a>
         {% endfor %}
