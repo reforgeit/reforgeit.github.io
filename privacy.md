@@ -78,7 +78,7 @@ Under the GDPR and comparable privacy laws, you have the right to:
 - Withdraw consent at any time (without affecting prior lawful processing)
 - Lodge a complaint with a supervisory authority—in Poland, the President of the Personal Data Protection Office (**Urząd Ochrony Danych Osobowych — UODO**, [uodo.gov.pl](https://uodo.gov.pl/))
 
-To delete an app account or request removal of any associated data, please follow the instructions on our dedicated [Account &amp; Data Deletion page](/data-deletion/).
+To request deletion of an account or any associated data, email [{{ site.company.privacy_email }}](mailto:{{ site.company.privacy_email }}) or [{{ site.company.support_email }}](mailto:{{ site.company.support_email }}) with the app name and relevant account details, and we will process your request promptly.
 
 ## 8. Changes to This Policy
 

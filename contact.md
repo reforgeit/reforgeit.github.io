@@ -34,7 +34,3 @@ If your deployments are painful or your infrastructure is held together with duc
 **{{ site.author.location }}** (CET/CEST timezone). Available for remote B2B consulting globally through **{{ site.company.legal_name }}**.
 
 I typically respond within 24 hours.
-
-<div class="callout" markdown="1">
-**Mobile Apps &amp; Games Support:** Looking for help with a Google Play app or game published by {{ site.company.legal_name }}? Reach out to [{{ site.company.support_email }}](mailto:{{ site.company.support_email }}) or visit the [Apps &amp; Games](/apps/) page.
-</div>

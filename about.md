@@ -1,26 +1,32 @@
 ---
 layout: page
 title: "About"
-description: "Milosz Czajkowski — DevOps Technical Lead with 9+ years building cloud infrastructure across defense, finance, and automotive. Based in Poznań, Poland."
+description: "Milosz Czajkowski — Senior DevSecOps Engineer with 9+ years building cloud infrastructure across defense, finance, automotive, and fintech. Based in Poznań, Poland."
 permalink: /about/
 ---
 
-I'm Milosz Czajkowski, a DevOps Technical Lead working remotely from Poznań, Poland. I design internal developer platforms and fix the infrastructure nobody wants to touch.
+I'm Milosz Czajkowski, a Senior DevSecOps Engineer working remotely from Poznań, Poland. I design secure cloud infrastructure and internal developer platforms, and fix the systems nobody wants to touch.
 
 ## Background
 
 Mathematics degree from Adam Mickiewicz University (BSc and MSc). The math background means I'm wired to simplify. I look for what can be removed, not what can be added.
 
-I started in defense tech at BAE Systems, maintaining CI/CD for enterprise systems. Moved to GFT building cloud infrastructure for financial services. At Keyloop, I went from DevOps Engineer to Technical Lead, designing the internal developer platform that became the company standard.
+I started in defense tech at BAE Systems, maintaining CI/CD for enterprise systems. Moved to GFT building cloud infrastructure for financial services. At Keyloop, I went from DevOps Engineer to Technical Lead, designing the internal developer platform that became the company standard. Today, I work as a Senior DevSecOps Engineer in fintech.
 
 ## Career
 
 <div class="timeline">
   <div class="timeline-item">
-    <span class="timeline-date">2024 — Present</span>
+    <span class="timeline-date">Mar 2026 — Present</span>
+    <h3 class="timeline-title">Senior DevSecOps Engineer</h3>
+    <span class="timeline-company">Undisclosed Fintech · Remote</span>
+    <p>Securing cloud infrastructure, CI/CD pipelines, and platform delivery in a regulated fintech environment.</p>
+  </div>
+  <div class="timeline-item">
+    <span class="timeline-date">2024 — 2026</span>
     <h3 class="timeline-title">DevOps Technical Lead</h3>
     <span class="timeline-company">Keyloop · Warsaw, Poland</span>
-    <p>Leading platform engineering. Architecture decisions, team mentoring, working across Architecture, IT, and Business divisions. The platform I built now serves 30+ teams.</p>
+    <p>Led platform engineering. Architecture decisions, team mentoring, working across Architecture, IT, and Business divisions. The platform I built serves 30+ teams.</p>
   </div>
   <div class="timeline-item">
     <span class="timeline-date">2021 — 2024</span>
@@ -92,7 +98,7 @@ I started in defense tech at BAE Systems, maintaining CI/CD for enterprise syste
 - MSc Mathematics, Adam Mickiewicz University, Poznań
 - BSc Mathematics, Adam Mickiewicz University, Poznań
 
-**Consulting Entity:** Independent B2B practice operated under **{{ site.company.legal_name }}** ([Company &amp; Legal Info](/legal/)).
+**Consulting Entity:** Independent B2B practice operated under **{{ site.company.legal_name }}**.
 
 ## Technical Skills
 

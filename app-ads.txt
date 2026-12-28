@@ -1,6 +1,0 @@
-# app-ads.txt for reforgeit.dev (reforgeIT Miłosz Czajkowski, D-U-N-S: 674367423)
-# Authorized Digital Sellers for mobile apps published on Google Play.
-#
-# When monetizing apps with Google AdMob or another ad network, add your
-# publisher entry below (one line per network), for example:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

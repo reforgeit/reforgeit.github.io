@@ -28,38 +28,23 @@
     }
   }
 
-  .footer-legal {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: var(--space-1) var(--space-2);
-    margin: var(--space-4) auto;
-    padding-top: var(--space-4);
-    border-top: 1px solid rgba(48, 54, 61, 0.6);
+  .copyright {
     font-size: var(--font-size-xs);
+    color: var(--text-muted);
+    margin-top: var(--space-4);
 
     a {
       color: var(--text-muted);
       font-size: var(--font-size-xs);
-      min-height: 36px;
-      padding: var(--space-1) var(--space-2);
+      display: inline;
+      min-height: auto;
+      padding: var(--space-2) var(--space-1);
 
       &:hover,
       &:focus {
         color: var(--color-primary);
       }
     }
-
-    .footer-sep {
-      color: var(--border-color);
-    }
-  }
-
-  .copyright {
-    font-size: var(--font-size-xs);
-    color: var(--text-muted);
-    margin-top: var(--space-4);
   }
 }
 

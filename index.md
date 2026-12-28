@@ -1,7 +1,7 @@
 ---
 layout: home
-title: "Milosz Czajkowski | DevOps Technical Lead & Consultant"
-description: "DevOps Technical Lead and Consultant at ReforgeIT in Poznań, Poland. Specializing in AWS, Kubernetes, Terraform, and internal developer platforms. Available for remote consulting."
+title: "Milosz Czajkowski | Senior DevSecOps & DevOps Consultant"
+description: "Senior DevSecOps Engineer and DevOps Consultant at ReforgeIT in Poznań, Poland. Specializing in AWS, Kubernetes, Terraform, cloud security, and internal developer platforms. Available for remote consulting."
 hero_title: "DevOps Consultant"
 hero_tagline: "I build the infrastructure that lets your team deploy on Friday without sweating."
 ---
@@ -76,7 +76,7 @@ hero_tagline: "I build the infrastructure that lets your team deploy on Friday w
 
 ## About Me
 
-I've spent 9+ years building production infrastructure across defense (BAE Systems), finance (GFT), and automotive (Keyloop). Currently a DevOps Technical Lead and founder of **ReforgeIT**.
+I've spent 9+ years building secure production infrastructure across defense (BAE Systems), finance (GFT), automotive (Keyloop), and fintech. Currently a Senior DevSecOps Engineer and founder of **ReforgeIT**.
 
 Every role has been the same job underneath: take brittle, slow infrastructure and turn it into systems engineers actually enjoy shipping on.
 

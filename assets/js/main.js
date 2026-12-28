@@ -158,8 +158,9 @@
   if (typedTextEl && motionAllowed()) {
     const roles = [
       typedTextEl.textContent.trim(),
-      'Cloud Engineer',
+      'Senior DevSecOps',
       'Platform Engineer',
+      'Cloud Engineer',
       'Technical Lead',
     ];
 

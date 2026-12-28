@@ -3,8 +3,8 @@
 # =============================================================================
 
 title: "Milosz Czajkowski"
-tagline: "DevOps Technical Lead & Consultant"
-description: "DevOps Technical Lead & Consultant at ReforgeIT. Specializing in AWS, Kubernetes, Terraform, and internal developer platforms. Based in Poznań, Poland, working remotely globally."
+tagline: "Senior DevSecOps & DevOps Consultant"
+description: "Senior DevSecOps Engineer & DevOps Consultant at ReforgeIT. Specializing in AWS, Kubernetes, Terraform, cloud security, and internal developer platforms. Based in Poznań, Poland, working remotely globally."
 url: "https://reforgeit.dev"
 baseurl: ""
 lang: "en"
@@ -26,7 +26,7 @@ author:
   location: "Poznań, Poland"
 
 # =============================================================================
-# COMPANY / LEGAL (Google Play Organization & B2B Consulting)
+# COMPANY / ENTITY DETAILS
 # =============================================================================
 
 company:
@@ -64,16 +64,6 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
-# Collections (ready for future Google Play mobile apps/games pages in _apps/)
-collections:
-  apps:
-    output: true
-    permalink: /apps/:name/
-
-# Include dotfiles needed for mobile app verification (e.g., Android App Links)
-include:
-  - .well-known
-
 # =============================================================================
 # EXCLUDES
 # =============================================================================
@@ -101,8 +91,3 @@ defaults:
       path: ""
     values:
       image: /assets/images/og-image.png
-  - scope:
-      path: ""
-      type: "apps"
-    values:
-      layout: app
